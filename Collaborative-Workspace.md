@@ -30,7 +30,7 @@ You can use `go-redis` as a collaborative workspace for GNU Octave and Matlab.
     >> 
     
 
-# read your (interim) results in GNU Octave or Matlab
+# Read your (interim) results in GNU Octave or Matlab
 
     octave:1> r = redis;
     octave:2> tic, m = r.redis2array('m'); toc
