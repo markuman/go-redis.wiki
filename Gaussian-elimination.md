@@ -6,7 +6,7 @@ currently we've to do this step by hand ... no automagic by go-redis yet.
     21:23 $ redis-cli SCRIPT LOAD "$(cat gaussian.lua)"
     "15d33d14f48708a38a828adbfb1f464798ad8e59"
 
-### general workflow on GNU Octave/Matlab
+### general workflow in GNU Octave/Matlab
 
 To solve A*x = b, let's create A and b.
 
