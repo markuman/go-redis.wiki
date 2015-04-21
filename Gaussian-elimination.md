@@ -45,22 +45,24 @@ Result calculated by GNU Octave/Matlab
 
 Result calculated by Lua in Redis
 
+
+
     >> x
 
     x =
 
-        2.9230
-       11.7568
-      -20.2734
-       16.8185
-        3.1813
-        2.1696
-        7.7941
-       -5.2625
-      -19.7732
-       22.5893
+        2.9227
+       11.7630
+      -20.2694
+       16.8191
+        3.1782
+        2.1669
+        7.7981
+       -5.2681
+      -19.7751
+       22.5863
 
-Well, besides some rounding problems ... it looks fine.
+...if you get rounding problems, increase `r.precision` before storing the arrays.
 
 ### why?
 
