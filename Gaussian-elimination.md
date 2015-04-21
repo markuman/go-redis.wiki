@@ -65,7 +65,7 @@ Well, besides some rounding problems ... it looks fine.
 ### why?
 
 Ever run out of memory in GNU Octave or Matlab? Well, 
-- simple pump your huge matrices into a redis cluster
+- simple pump your huge matrices into a redis cluster (_never tried a redis cluster. any support/donations?_)
 - pray for fast bandwidth
 - worry about visualization or varification methodes of those data
 - ... this is just a poc :)
