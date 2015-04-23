@@ -59,9 +59,9 @@ When you're using `array2redis`, two lists using `RPUSH` will be created.
 
 
 The first list will be `keyname.values`.  
-The values are stored _(like in the nature of GNU Octave and Matlab)_ in one column [Column Major Order](https://en.wikipedia.org/wiki/Row-major_order). 
+The values are stored _(like in the nature of GNU Octave and Matlab)_ in one column. It's simple [Column Major Order](https://en.wikipedia.org/wiki/Row-major_order). 
 
-The second list will be `keyname.dimension`.  
-There is the `size(array)` information saved _(column major order too)_.
+The second list is `keyname.dimension`.  
+This is where the information of `size(array)` is stored. _(column major order too)_.
 
-At least, `keyname` will be grouped `keyname.values` and `keyname.dimension` with `SADD`.
+At least, `keyname` is the group of `keyname.values` and `keyname.dimension` using `SADD`.
