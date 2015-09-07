@@ -1,10 +1,6 @@
 ### load script permanent into redis
 
-currently we've to do this step by hand ... no automagic by go-redis yet.
-
-    ✔ ~/git/go-redis/mex [master|✚ 1…8] 
-    21:23 $ redis-cli SCRIPT LOAD "$(cat gaussian.lua)"
-    "15d33d14f48708a38a828adbfb1f464798ad8e59"
+    >> r = r.loadGaussian('go-redis/mex/gaussian.lua');
 
 ### general workflow in GNU Octave/Matlab
 
@@ -67,8 +63,8 @@ Result calculated by Lua in Redis
 ### why?
 
 Ever run out of memory in GNU Octave or Matlab? Well, 
-- simple pump your huge matrices into a redis cluster (_never tried a redis cluster. any support/donations?_)
+- simple pump your huge matrices into a redis instance on a larger server.
 - pray for fast bandwidth
 - worry about visualization or varification methodes of those data
-- ... this is just a poc :)
+
 
