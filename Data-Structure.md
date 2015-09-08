@@ -33,3 +33,9 @@ The second list is `keyname.dimension`.
 This is where the information of `size(array)` is stored. _(column major order too)_.
 
 At least, `keyname` is the group of `keyname.values` and `keyname.dimension` using `SADD`.
+
+You can save any numerical array (size and number of dimensions doesn't matter). The only limitting factor might be your bandwidth to redis and the max memory size of your redis instance.  
+
+With `redis2array` you can read back the array to Matlab/Octave.
+
+When you've just need a range of your array, you can simply use `range2array`. But take care, it only support 2D and 3D arrays!
